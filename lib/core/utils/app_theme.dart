@@ -1,0 +1,66 @@
+// import 'package:creativa_coffe/core/utils/app_colors.dart';
+// import 'package:flutter/material.dart';
+
+// class Apptheme {
+//   static ThemeData lightTheme = ThemeData(
+//     appBarTheme: AppBarTheme(
+//       backgroundColor: AppColors.whiteColor,
+//       elevation: 0,
+//       iconTheme: IconThemeData(color: AppColors.darkcolor),
+//     ),
+//     colorScheme: ColorScheme.fromSeed(
+//       seedColor: AppColors.primaryColor,
+//       onSurface: AppColors.darkcolor,
+//     ),
+//     scaffoldBackgroundColor: AppColors.whiteColor,
+//     inputDecorationTheme: InputDecorationTheme(
+//       enabledBorder: OutlineInputBorder(
+//         borderRadius: BorderRadius.circular(8),
+//         borderSide: BorderSide(color: AppColors.bordercolor),
+//       ),
+//       focusedBorder: OutlineInputBorder(
+//         borderRadius: BorderRadius.circular(8),
+//         borderSide: BorderSide(color: AppColors.bordercolor),
+//       ),
+//       errorBorder: OutlineInputBorder(
+//         borderRadius: BorderRadius.circular(8),
+//         borderSide: BorderSide(color: AppColors.bordercolor),
+//       ),
+//       focusedErrorBorder: OutlineInputBorder(
+//         borderRadius: BorderRadius.circular(8),
+//         borderSide: BorderSide(color: AppColors.bordercolor),
+//       ),
+//     ),
+//   );
+
+//   static ThemeData darkTheme = ThemeData(
+//     appBarTheme: AppBarTheme(
+//       backgroundColor: AppColors.darkcolor,
+//       elevation: 0,
+//       iconTheme: IconThemeData(color: AppColors.primaryColor),
+//     ),
+//     colorScheme: ColorScheme.fromSeed(
+//       seedColor: AppColors.primaryColor,
+//       onSurface: AppColors.whiteColor,
+//     ),
+//     scaffoldBackgroundColor: AppColors.darkcolor,
+//     inputDecorationTheme: InputDecorationTheme(
+//       enabledBorder: OutlineInputBorder(
+//         borderRadius: BorderRadius.circular(8),
+//         borderSide: BorderSide(color: AppColors.bordercolor),
+//       ),
+//       focusedBorder: OutlineInputBorder(
+//         borderRadius: BorderRadius.circular(8),
+//         borderSide: BorderSide(color: AppColors.bordercolor),
+//       ),
+//       errorBorder: OutlineInputBorder(
+//         borderRadius: BorderRadius.circular(8),
+//         borderSide: BorderSide(color: AppColors.bordercolor),
+//       ),
+//       focusedErrorBorder: OutlineInputBorder(
+//         borderRadius: BorderRadius.circular(8),
+//         borderSide: BorderSide(color: AppColors.bordercolor),
+//       ),
+//     ),
+//   );
+// }
