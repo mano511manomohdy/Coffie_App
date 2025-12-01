@@ -126,8 +126,8 @@ class _HomeScreenState extends State<HomeScreen> {
                         // -------------------- GRID VIEW --------------------
                         Expanded(
                           child: GridView.builder(
-                            shrinkWrap: true,
-                            physics: NeverScrollableScrollPhysics(),
+                            // shrinkWrap: true,
+                            // physics: NeverScrollableScrollPhysics(),
                             padding: const EdgeInsets.symmetric(horizontal: 12),
                             gridDelegate:
                                 const SliverGridDelegateWithFixedCrossAxisCount(
