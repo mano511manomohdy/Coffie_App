@@ -5,10 +5,10 @@ import 'package:creativa_coffe/feature/bottom_nav_bar/bottom_nav_bar.dart';
 
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 class Splash extends StatelessWidget {
   const Splash({super.key});
-
   @override
   Widget build(BuildContext context) {
     var h = MediaQuery.of(context).size.height;
@@ -69,7 +69,10 @@ class Splash extends StatelessWidget {
                     ),
                     Gap(20),
                     GestureDetector(
-                      onTap: () {
+                      onTap: () async {
+                        final SharedPreferences prefs =
+                            await SharedPreferences.getInstance();
+                        await prefs.setBool("isLogged", true);
                         context.pushTo(BottomNavBar());
                       },
                       child: Container(
